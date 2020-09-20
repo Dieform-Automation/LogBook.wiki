@@ -10,5 +10,5 @@ The following are a few examples of what is expected to be documented
 
 # Team Members
 LogBook is being developed by two software engineering students
-- Amar Jasarbasic (Backend/DevOps)
-- Hamza Basrai (Frontend/Project Manager)
+- [Amar Jasarbasic](https://github.com/amarj) (Backend/DevOps)
+- [Hamza Basrai](https://github.com/hamzabasrai) (Frontend/Project Manager)
